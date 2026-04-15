@@ -56,3 +56,55 @@ nav a:hover {
     color: var(--accent);
     border-bottom-color: var(--accent);
 }
+
+/* HERO */
+.hero {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 160px 8vw;
+    background-image: url('IMG/Hero_image.jpg');
+    background-size: cover;
+    background-position: 60% center;
+    animation-name: heroZoom;
+    animation-duration: 3s;
+}
+
+.hero h1 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 5vw;
+    color: var(--claire);
+    font-weight: 900;
+    margin-bottom: 16px;
+}
+
+.hero p {
+    font-size: 1.3rem;
+    color: var(--fond-1);
+    margin-bottom: 32px;
+    max-width: 500px;
+}
+
+/* BOUTON */
+.btn {
+    display: inline-block;
+    background-color: var(--accent);
+    color: var(--sombre);
+    padding: 14px 32px;
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 1.3rem;
+    letter-spacing: 2px;
+    border-radius: 5px;
+    animation-name: btnPulse;
+    animation-duration: 2s;
+    animation-iteration-count: infinite;
+    transition: background-color 0.2s;
+}
+
+.btn:hover {
+    background-color: var(--fond-2);
+    color: var(--accent);
+}

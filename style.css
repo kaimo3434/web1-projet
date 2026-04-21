@@ -108,3 +108,86 @@ nav a:hover {
     background-color: var(--fond-2);
     color: var(--accent);
 }
+
+/* EN-TETE DE PAGE */
+.page-entete {
+    padding: 64px;
+    text-align: center;
+    background-color: var(--fond-1);
+}
+
+.page-entete h1 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 4.375rem;
+    font-weight: 900;
+    margin-bottom: 10px;
+    color: var(--accent);
+}
+
+.page-entete p {
+    font-size: 1.25rem;
+    opacity: 0.7;
+}
+
+/* SECTIONS IMAGE + TEXTE */
+.section-media {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-start;
+    justify-content: center;
+    gap: 80px;
+    padding: 96px 8vw;
+    background-color: var(--fond-1);
+}
+
+.section-media--inverse {
+    flex-direction: row-reverse;
+}
+
+.section-media--sombre {
+    background-color: var(--fond-2);
+}
+
+.section-media--sombre h2,
+.section-media--sombre p,
+.section-media--sombre li {
+    color: var(--claire);
+}
+
+.media-img {
+    max-width: 380px;
+    width: 100%;
+    height: auto;
+    border-radius: 12px;
+}
+
+.media-texte {
+    flex: 1;
+    min-width: 280px;
+    max-width: 480px;
+}
+
+.media-texte h2 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 3rem;
+    font-weight: 700;
+    color: var(--accent);
+    margin-bottom: 16px;
+}
+
+.media-texte p {
+    line-height: 1.9;
+    margin-bottom: 20px;
+    font-size: 1.125rem;
+}
+
+.media-texte ul {
+    list-style: none;
+    margin-bottom: 32px;
+}
+
+.media-texte ul li {
+    line-height: 1.8;
+    margin-bottom: 6px;
+    font-size: 1.125rem;
+}

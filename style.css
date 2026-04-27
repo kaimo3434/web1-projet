@@ -249,3 +249,56 @@ nav a:hover {
     max-width: 380px;
     line-height: 1.6;
 }
+
+/* TENUES SECTION */
+.page-entete--milieu {
+    padding-top: 80px;
+}
+
+.page-entete h2 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 3.5rem;
+    font-weight: 700;
+    color: var(--principale);
+    margin-bottom: 10px;
+}
+
+.tenues-section {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 32px;
+    padding: 48px 8vw 96px;
+    justify-content: center;
+}
+
+.tenue-card {
+    flex: 1;
+    min-width: 260px;
+    max-width: 360px;
+    background-color: var(--claire);
+    border: 1px solid rgba(59, 42, 26, 0.1);
+    border-radius: 12px;
+    padding: 40px;
+}
+
+.tenue-card h3 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 2rem;
+    color: var(--accent);
+    margin-bottom: 13px;
+}
+
+.tenue-card p {
+    font-size: 1rem;
+    line-height: 1.7;
+    margin-bottom: 24px;
+}
+
+.tenue-card ul {
+    list-style: none;
+}
+
+.tenue-card ul li {
+    font-size: 0.95rem;
+    line-height: 1.8;
+}

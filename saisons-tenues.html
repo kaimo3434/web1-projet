@@ -3,7 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Saisons & Tenues – Sillage</title>
+    <meta name="description" content="Découvrez quel parfum porter selon la saison et votre tenue du jour.">
+    <title>Saisons &amp; Tenues – Sillage</title>
     <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600;700&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
 </head>
@@ -24,23 +25,105 @@
     <main>
         <div class="page-entete">
             <h1>Saisons &amp; Tenues</h1>
-            <p>Le bon parfum au bon moment.</p>
+            <p>Le bon parfum au bon moment — selon la météo et votre style.</p>
         </div>
 
-        <!-- TODO: ajouter automne et hiver -->
         <section class="saisons-grid">
             <div class="saison-card saison-printemps">
-                <h2>Printemps</h2>
-                <p>Floral, vert, musqué</p>
+                <img src="IMG/saison-printemps.png" alt="Printemps" class="saison-icon">
+                <div>
+                    <span class="saison-label">Printemps</span>
+                    <h2>Fraîcheur florale</h2>
+                    <p class="saison-familles">Floral · Vert · Musqué</p>
+                    <p class="saison-tip">Optez pour des notes de fleurs blanches, de thé vert ou de muguet. Légèreté avant tout.</p>
+                </div>
             </div>
             <div class="saison-card saison-ete">
-                <h2>Été</h2>
-                <p>Agrumes, frais, marins</p>
+                <img src="IMG/saison-ete.png" alt="Été" class="saison-icon">
+                <div>
+                    <span class="saison-label">Été</span>
+                    <h2>Légèreté solaire</h2>
+                    <p class="saison-familles">Aquatique · Agrumes · Ozonic</p>
+                    <p class="saison-tip">Les fragrances lourdes deviennent étouffantes sous la chaleur. Préférez les eaux légères.</p>
+                </div>
+            </div>
+            <div class="saison-card saison-automne">
+                <img src="IMG/saison-automne.png" alt="Automne" class="saison-icon">
+                <div>
+                    <span class="saison-label">Automne</span>
+                    <h2>Profondeur dorée</h2>
+                    <p class="saison-familles">Boisé · Épicé · Cuir</p>
+                    <p class="saison-tip">Les notes d'ambre et de bois s'accordent parfaitement avec les teintes cuivrées de la saison.</p>
+                </div>
+            </div>
+            <div class="saison-card saison-hiver">
+                <img src="IMG/saison-hiver.png" alt="Hiver" class="saison-icon">
+                <div>
+                    <span class="saison-label">Hiver</span>
+                    <h2>Intensité profonde</h2>
+                    <p class="saison-familles">Oriental · Vanillé · Encens</p>
+                    <p class="saison-tip">La chaleur du corps sous les vêtements amplifie les fragrances les plus intenses.</p>
+                </div>
+            </div>
+        </section>
+
+        <div class="page-entete page-entete--milieu">
+            <h2>Selon votre tenue</h2>
+            <p>Chaque occasion appelle une signature olfactive différente.</p>
+        </div>
+
+        <section class="tenues-section">
+            <div class="tenue-card">
+                <h3>Quotidien</h3>
+                <p>Frais, discret, passe-partout. Un parfum qui accompagne sans s'imposer.</p>
+                <ul>
+                    <li>Eau de cologne ou eau de toilette légère</li>
+                    <li>Notes citronnées, aquatiques ou vertes</li>
+                    <li>1 à 2 vaporisations suffisent</li>
+                </ul>
+            </div>
+            <div class="tenue-card">
+                <h3>Soirée</h3>
+                <p>Intense, mémorable, sensuel. Celui qu'on remarque et dont on se souvient.</p>
+                <ul>
+                    <li>Eau de parfum ou extrait de parfum</li>
+                    <li>Notes boisées, orientales ou ambrées</li>
+                    <li>Appliquez sur la nuque et les poignets</li>
+                </ul>
+            </div>
+            <div class="tenue-card">
+                <h3>Bureau</h3>
+                <p>Propre, confiant, sobre. Présent sans déranger vos collègues.</p>
+                <ul>
+                    <li>Concentration légère à modérée</li>
+                    <li>Notes florales douces ou boisées propres</li>
+                    <li>Évitez les fragrances trop sucrées ou lourdes</li>
+                </ul>
             </div>
         </section>
     </main>
     <footer>
-        <p>SILLAGE 2026</p>
+        <div class="footer-zone">
+            <p class="footer-logo">SILLAGE</p>
+            <p>Le guide du parfum moderne.</p>
+        </div>
+        <div class="footer-zone">
+            <h4>Navigation</h4>
+            <ul>
+                <li><a href="le-guide.html">Le Guide</a></li>
+                <li><a href="saisons-tenues.html">Saisons &amp; Tenues</a></li>
+                <li><a href="luxe-dupes.html">Luxe &amp; Dupes</a></li>
+                <li><a href="familles-olfactives.html">Familles Olfactives</a></li>
+            </ul>
+        </div>
+        <div class="footer-zone">
+            <h4>Informations</h4>
+            <ul>
+                <li><a href="#">Notre histoire</a></li>
+                <li><a href="#">Contact</a></li>
+                <li><a href="#">Newsletter</a></li>
+            </ul>
+        </div>
     </footer>
 </body>
 </html>

@@ -402,3 +402,127 @@ em {
     border-top: 1px solid rgba(59, 42, 26, 0.1);
     padding-top: 13px;
 }
+
+/* BANNER PAGE */
+.banner-page {
+    min-height: 45vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 96px 8vw;
+    background-image: linear-gradient(rgba(0,0,0,0.65), rgba(0,0,0,0.65)), url('IMG/Hero_image.jpg');
+    background-size: cover;
+    background-position: center;
+}
+
+.banner-page h1 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 4rem;
+    color: var(--claire);
+    font-weight: 900;
+    margin-bottom: 16px;
+}
+
+.banner-page p {
+    font-size: 1.25rem;
+    color: var(--fond-1);
+    max-width: 600px;
+}
+
+/* DUPES INTRO */
+.dupes-intro {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 64px;
+    padding: 64px 8vw;
+    align-items: flex-start;
+}
+
+.dupes-intro-texte {
+    flex: 1;
+    min-width: 280px;
+}
+
+.dupes-intro-texte h2 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 2.5rem;
+    color: var(--accent);
+    margin-bottom: 16px;
+}
+
+.dupes-intro-texte p {
+    font-size: 1.125rem;
+    line-height: 1.8;
+    margin-bottom: 16px;
+}
+
+.dupes-conseil {
+    width: 280px;
+    background-color: var(--fond-2);
+    border-radius: 12px;
+    padding: 32px;
+}
+
+.dupes-conseil p, .dupes-conseil li {
+    color: var(--claire);
+    font-size: 0.95rem;
+    line-height: 1.8;
+}
+
+.dupes-conseil h3 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.5rem;
+    color: var(--accent);
+    margin-bottom: 16px;
+}
+
+.dupes-conseil ol {
+    padding-left: 20px;
+}
+
+/* TABLE */
+.table-wrapper {
+    padding: 0 8vw 96px;
+    overflow: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+thead th {
+    background-color: var(--fond-2);
+    color: var(--claire);
+    padding: 16px 20px;
+    text-align: left;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1rem;
+    font-weight: 700;
+}
+
+tbody td {
+    padding: 14px 20px;
+    border-bottom: 1px solid rgba(59, 42, 26, 0.12);
+    font-size: 1rem;
+}
+
+tbody tr:nth-child(even) td {
+    background-color: var(--claire);
+}
+
+.td-nom-luxe {
+    font-weight: 700;
+}
+
+.td-prix-luxe {
+    color: var(--fond-2);
+    font-weight: 700;
+}
+
+.td-prix-dupe {
+    color: var(--accent);
+    font-weight: 700;
+}

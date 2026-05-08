@@ -526,3 +526,58 @@ tbody tr:nth-child(even) td {
     color: var(--accent);
     font-weight: 700;
 }
+
+/* FOOTER */
+footer {
+    background-color: var(--sombre);
+    color: var(--claire);
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    padding: 48px 96px;
+    gap: 32px;
+    flex-wrap: wrap;
+}
+
+.footer-zone {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    flex: 1;
+    min-width: 160px;
+}
+
+.footer-logo {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.8rem;
+    letter-spacing: 5px;
+    color: var(--accent);
+}
+
+footer h4 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1rem;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: var(--accent);
+    margin-bottom: 5px;
+}
+
+footer ul {
+    list-style: none;
+}
+
+footer a {
+    color: var(--claire);
+    text-decoration: none;
+    font-size: 1rem;
+}
+
+footer a:hover {
+    color: var(--accent);
+}
+
+footer p {
+    font-size: 1rem;
+    color: #888;
+}

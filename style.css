@@ -581,3 +581,97 @@ footer p {
     font-size: 1rem;
     color: #888;
 }
+
+/* PAGE GRILLE */
+.page-grille {
+    display: grid;
+    grid-template-rows: auto 1fr auto;
+    min-height: 100vh;
+}
+
+.page-grille header {
+    display: grid;
+    grid-template-columns: auto auto;
+    justify-content: center;
+    align-items: center;
+    gap: 80px;
+    position: sticky;
+    top: 0;
+}
+
+.page-grille footer {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    align-items: flex-start;
+}
+
+/* BANDE FAMILLES */
+.familles-bande {
+    display: flex;
+    flex-wrap: wrap;
+    padding: 0 8vw 32px;
+    gap: 4px;
+}
+
+.bande-item {
+    flex: 1;
+    text-align: center;
+    padding: 29px 16px;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.125rem;
+    letter-spacing: 2px;
+    color: var(--claire);
+    min-width: 130px;
+}
+
+.bande-floral    { background-color: #c8779a; }
+.bande-boise     { background-color: #6b7c4d; }
+.bande-oriental  { background-color: #a05c2c; }
+.bande-frais     { background-color: #4a8fb5; }
+.bande-aquatique { background-color: #3a7a8c; }
+.bande-chypre    { background-color: #7a6a45; }
+
+/* TERMES GUIDE */
+.guide-aside {
+    margin: 0 8vw 96px;
+    background-color: var(--fond-2);
+    border-radius: 12px;
+    padding: 48px;
+}
+
+.guide-aside h3 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 2rem;
+    color: var(--accent);
+    margin-bottom: 24px;
+}
+
+.guide-aside ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+    list-style: none;
+}
+
+.guide-aside ul li {
+    background-color: var(--fond-1);
+    color: var(--sombre);
+    padding: 16px 24px;
+    border-radius: 8px;
+    font-size: 0.95rem;
+    flex: 1;
+    min-width: 200px;
+    line-height: 1.6;
+}
+
+/* ANIMATIONS */
+@keyframes heroZoom {
+    0%   { background-position: 45% 48%; }
+    100% { background-position: 60% 52%; }
+}
+
+@keyframes btnPulse {
+    0%   { box-shadow: 0 0 0 0 var(--accent); }
+    50%  { box-shadow: 0 0 0 6px var(--accent); }
+    100% { box-shadow: 0 0 0 0 var(--accent); }
+}
